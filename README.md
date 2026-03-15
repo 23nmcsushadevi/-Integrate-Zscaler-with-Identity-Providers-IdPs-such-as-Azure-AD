@@ -1,1 +1,1 @@
-# -Integrate-Zscaler-with-Identity-Providers-IdPs-such-as-Azure-AD
+https://drive.google.com/file/d/1iozhsAzGsI6PvIDbZ6Lb0RsTNtxZFBRS/view?usp=sharing
